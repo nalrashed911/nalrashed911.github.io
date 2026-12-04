@@ -1,0 +1,9 @@
+{
+  "interstitial": {
+    "enabled": true,
+    "start": 5,
+    "every": 3,
+    "minGapSec": 0,
+    "tiers": []
+  }
+}
